@@ -64,7 +64,7 @@ The homepage is not changed, stays English-only, and does not link here.
 
   | English              | Turkish                   |
   |----------------------|---------------------------|
-  | Sell with me         | Benimle satış yapın       |
+  | Sell with me         | Birlikte satalım          |
   | Partners             | İş ortakları              |
   | Businesses           | Şirketler                 |
   | ← All businesses     | ← Tüm şirketler           |
