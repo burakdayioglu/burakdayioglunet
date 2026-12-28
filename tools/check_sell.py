@@ -92,8 +92,9 @@ def check_page(page, lang, en_url, tr_url, allow_placeholders, errors):
         if target and not target.exists():
             errors.append(f"{rel}: broken link {url}")
 
-    listed = {Path(u).name for u in parser.downloads if not u.endswith(".zip")}
-    for url in (u for u in parser.downloads if u.endswith(".zip")):
+    kits = [u for u in parser.downloads if u.endswith("-Sales-Kit.zip")]
+    listed = {Path(u).name for u in parser.downloads if u not in kits}
+    for url in kits:
         target = local_target(page, url)
         if not (target and target.exists()):
             continue  # already reported as a broken link
