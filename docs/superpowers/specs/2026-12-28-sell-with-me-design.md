@@ -79,7 +79,8 @@ The homepage is not changed, stays English-only, and does not link here.
 ## Hub page
 
 - Short intro addressed to partners (supplied by Burak, per language).
-- Full-width intro paragraph.
+- Intro paragraph with Burak's portrait (`sellwithdayioglu/burak-dayioglu.jpg`, 4:5) to its
+  right; the portrait drops below the intro on phones.
 - A 2×2 grid of cards (one column on phones), in the order of the table above. Each card:
   company logo (`sellwithdayioglu/logos/`), name, Burak's role, and the business's
   summary paragraph (same text as its page), linking to the business page in the same

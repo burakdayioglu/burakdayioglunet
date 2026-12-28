@@ -50,3 +50,7 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(
 .card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem}
 .card-desc{font-size:.875rem;line-height:1.6;color:#C3CEDA}
 @media (max-width:760px){.cards{grid-template-columns:1fr}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 13rem;gap:clamp(2rem,5vw,4.5rem);align-items:center;margin-top:clamp(3.5rem,9vw,6rem)}
+.hero .kicker{margin-top:0}
+.hero-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:1px solid rgba(255,255,255,.1);border-radius:2px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;gap:2rem}.hero-photo{width:12rem}}
