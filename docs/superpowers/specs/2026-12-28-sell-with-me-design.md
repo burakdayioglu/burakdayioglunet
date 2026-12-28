@@ -7,16 +7,16 @@ Date: 2026-12-28
 An unlisted set of pages for **partners who sell on Burak's behalf** (resellers, referral
 partners, consultants, freelance sellers). Each page gives a partner what they need to
 start outreach for one business: a summary, a cold email template, and the sales
-materials, plus a direct line to Burak. Every page exists in **English and Turkish**.
+materials. Every page exists in **English and Turkish**.
 
 ## Businesses
 
 | Business       | Slug             | Burak's role (EN) | Burak's role (TR)    |
 |----------------|------------------|-------------------|----------------------|
-| VeridiumID     | `veridiumid`     | Head of Growth    | supplied by Burak    |
-| Onlayer TPRM   | `onlayer-tprm`   | Head of Sales     | supplied by Burak    |
-| Archie         | `archie`         | Co-founder        | supplied by Burak    |
-| Metric Maestro | `metric-maestro` | Co-founder        | supplied by Burak    |
+| VeridiumID     | `veridiumid`     | Head of Growth    | Büyüme Direktörü     |
+| Onlayer TPRM   | `onlayer-tprm`   | Head of Sales     | Satış Direktörü      |
+| Archie         | `archie`         | Co-founder        | Kurucu Ortak         |
+| Metric Maestro | `metric-maestro` | Co-founder        | Kurucu Ortak         |
 
 ## Structure
 
@@ -68,24 +68,20 @@ The homepage is not changed, stays English-only, and does not link here.
   | Partners             | İş ortakları              |
   | Businesses           | Şirketler                 |
   | ← All businesses     | ← Tüm şirketler           |
-  | Contact              | İletişim                  |
-  | Summary              | Özet                      |
+    | Summary              | Özet                      |
   | Cold email template  | Soğuk e-posta şablonu     |
   | Subject:             | Konu:                     |
   | Copy / Copied        | Kopyala / Kopyalandı      |
   | Press Ctrl/⌘+C       | Ctrl/⌘+C'ye basın         |
   | Materials            | Materyaller               |
   | Download everything  | Hepsini indir             |
-  | Click to compose     | E-posta yazmak için tıklayın |
-  | my email address     | e-posta adresim           |
-
+    
 ## Hub page
 
 - Short intro addressed to partners (supplied by Burak, per language).
-- One row per business, in the order of the table above: name, Burak's role, one-line
-  description (supplied by Burak, per language), linking to the business page in the
-  same language.
-- Contact block at the bottom (see Contact).
+- One row per business, in the order of the table above: name, Burak's role, and the
+  business's summary paragraph (same text as its page), linking to the business page in
+  the same language.
 
 ## Business page
 
@@ -101,7 +97,6 @@ Top to bottom:
    button's labels come from `data-` attributes so the same script serves both
    languages.
 5. **Materials** — see below.
-6. **Contact** — see below.
 
 ## Materials
 
@@ -138,10 +133,8 @@ Top to bottom:
 
 ## Contact
 
-Same mechanism as the homepage: the email-address image (`/img/e-lg.png`, referenced
-by root-relative path) and the `openMail()` click-to-compose button. The address is
-not written in plain text. A short contact note above it, supplied by Burak per
-language and per page.
+No contact section, contact link or email address on any page (Burak's decision).
+Company websites: veridiumid.com, onlayer.com, archiesec.com, metricmaestro.com.
 
 ## Unlisted
 
@@ -164,14 +157,14 @@ Matches the homepage: `#06080A` background, `#E8EEF4` text, `#C3CEDA` body copy,
 `#FF8A3D` accent, Helvetica Neue body, monospace uppercase labels, faint vertical grid
 background, section headings with the orange-to-grey rule. The ten pages share one
 stylesheet, `sellwithdayioglu/sell.css`, and one script, `sellwithdayioglu/sell.js`
-(`openMail()` and the Copy button), so the layout is edited in one place. The homepage
+(the Copy button), so the layout is edited in one place. The homepage
 keeps its own inline styles and is not touched. Responsive at phone width.
 
 ## Content workflow
 
-- All copy (hub intro, one-liners, summaries, email templates, material labels, roles,
-  contact notes) is supplied by Burak in English and Turkish and pasted verbatim.
-  Website links are supplied once. Nothing is invented or translated.
+- All copy (hub intro, summaries, email templates, material labels) is supplied by Burak
+  in English and Turkish and pasted verbatim. Exception: Turkish role titles were
+  translated by Claude at Burak's request.
 - Pages are built first with clearly marked placeholders (`[[PLACEHOLDER: …]]`) for
   missing copy and files; they are filled in as Burak supplies them.
 - Done means: `grep -r "PLACEHOLDER" sellwithdayioglu/` returns nothing.

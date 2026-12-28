@@ -40,9 +40,4 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(
 .row-title{font-weight:500}
 .rows a:hover .row-title{color:#FF8A3D}
 .row-meta{font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:#7C8794}
-.row-desc{flex:1 0 100%;color:#C3CEDA}
-
-.contact-note{max-width:48ch;margin:0 0 1.5rem}
-.mail{display:inline-block;max-width:100%;padding:0 0 .35rem;background:none;border:0;border-bottom:1px solid rgba(255,138,61,.55);cursor:pointer}
-.mail:hover{border-bottom-color:#FF8A3D}
-.mail img{display:block;width:min(100%,28rem);height:auto}
+.row-desc{flex:1 0 100%;padding-right:max(0px,calc(100% - 62ch));color:#C3CEDA}

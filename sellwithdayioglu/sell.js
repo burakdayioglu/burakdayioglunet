@@ -1,5 +1,3 @@
-function openMail(){var u=['burak',String.fromCharCode(64),'burakdayioglu','.net'].join('');window.location.href='mail'+'to:'+u;}
-
 (function(){
   var btn=document.getElementById('copy-email'),text=document.getElementById('email-text');
   if(!btn||!text)return;
