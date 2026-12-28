@@ -24,30 +24,31 @@ Plain hand-written HTML, no build step, no dependencies — same approach as `in
 
 ```
 sellwithdayioglu/
-  index.html                  hub (EN)
+  index.html                  hub (TR, default)
   sell.css · sell.js          shared by all ten pages
+  logos/ · burak-dayioglu.png hub images
   veridiumid/
-    index.html                business page (EN)
+    index.html                business page (TR)
     <material files>          descriptive names, see Materials — stored once, here
     <sales kit zip>
   onlayer-tprm/   …same
   archie/         …same
   metric-maestro/ …same
-  tr/
-    index.html                hub (TR)
-    veridiumid/index.html     business page (TR) — links to ../../veridiumid/<files>
+  en/
+    index.html                hub (EN)
+    veridiumid/index.html     business page (EN) — links to /sellwithdayioglu/veridiumid/<files>
     onlayer-tprm/index.html
     archie/index.html
     metric-maestro/index.html
 ```
 
-URLs: `burakdayioglu.net/sellwithdayioglu/`, `…/sellwithdayioglu/<slug>/`,
-`…/sellwithdayioglu/tr/` and `…/sellwithdayioglu/tr/<slug>/`.
+URLs: `burakdayioglu.net/sellwithdayioglu/` and `…/sellwithdayioglu/<slug>/` (Turkish),
+`…/sellwithdayioglu/en/` and `…/sellwithdayioglu/en/<slug>/` (English).
 The homepage is not changed, stays English-only, and does not link here.
 
 ## Languages
 
-- English is the default (unprefixed paths); Turkish lives under `tr/` with the same
+- Turkish is the default (unprefixed paths); English lives under `en/` with the same
   slugs. No browser-language detection or redirects — Burak sends each partner the
   link in their language.
 - Every page has an **EN / TR** switch in the top bar linking to the same page in the
@@ -55,8 +56,8 @@ The homepage is not changed, stays English-only, and does not link here.
   but not linked.
 - `<html lang="en">` / `<html lang="tr">` as appropriate.
 - Every page declares both versions with
-  `<link rel="alternate" hreflang="en" href="/sellwithdayioglu/…">` and
-  `<link rel="alternate" hreflang="tr" href="/sellwithdayioglu/tr/…">`.
+  `<link rel="alternate" hreflang="en" href="/sellwithdayioglu/en/…">` and
+  `<link rel="alternate" hreflang="tr" href="/sellwithdayioglu/…">`.
 - **Copy:** Burak supplies every piece of copy in both languages and it is pasted
   verbatim — nothing is translated by Claude.
 - **Interface text** (fixed UI strings, not Burak's copy) is translated by Claude and
@@ -107,8 +108,8 @@ Top to bottom:
   presentation, but any document can be listed (comparison doc, one-pager, case
   study, …). Businesses may have different sets, and a business may have several of
   the same type (e.g. two brochures); each is its own row with its own label.
-- Files are the same in both languages and stored once, in the English business
-  folder; the Turkish page links to them there. Only the row labels differ — Burak
+- Files are the same in both languages and stored once, in the business folder at the
+  root (`sellwithdayioglu/<slug>/`); the English page links to them there. Only the row labels differ — Burak
   supplies each label in both languages.
 - Each row shows: the label, file type, and file size. The row is a download link with
   the `download` attribute.

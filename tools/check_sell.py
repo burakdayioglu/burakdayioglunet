@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Checks the unlisted /sellwithdayioglu/ pages (English and Turkish).
+"""Checks the unlisted /sellwithdayioglu/ pages (Turkish at the root, English under en/).
 
 Usage: python3 tools/check_sell.py [--allow-placeholders]
 """
@@ -58,11 +58,11 @@ def local_target(page, url):
 
 def pages():
     """Yields (file, lang, english_url, turkish_url) for all ten pages."""
-    yield SELL / "index.html", "en", BASE, BASE + "tr/"
-    yield SELL / "tr" / "index.html", "tr", BASE, BASE + "tr/"
+    yield SELL / "index.html", "tr", BASE + "en/", BASE
+    yield SELL / "en" / "index.html", "en", BASE + "en/", BASE
     for s in SLUGS:
-        yield SELL / s / "index.html", "en", f"{BASE}{s}/", f"{BASE}tr/{s}/"
-        yield SELL / "tr" / s / "index.html", "tr", f"{BASE}{s}/", f"{BASE}tr/{s}/"
+        yield SELL / s / "index.html", "tr", f"{BASE}en/{s}/", f"{BASE}{s}/"
+        yield SELL / "en" / s / "index.html", "en", f"{BASE}en/{s}/", f"{BASE}{s}/"
 
 
 def check_page(page, lang, en_url, tr_url, allow_placeholders, errors):
