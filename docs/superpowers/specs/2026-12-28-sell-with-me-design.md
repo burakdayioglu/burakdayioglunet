@@ -79,9 +79,11 @@ The homepage is not changed, stays English-only, and does not link here.
 ## Hub page
 
 - Short intro addressed to partners (supplied by Burak, per language).
-- One row per business, in the order of the table above: name, Burak's role, and the
-  business's summary paragraph (same text as its page), linking to the business page in
-  the same language.
+- Full-width intro paragraph.
+- A 2×2 grid of cards (one column on phones), in the order of the table above. Each card:
+  company logo (`sellwithdayioglu/logos/`), name, Burak's role, and the business's
+  summary paragraph (same text as its page), linking to the business page in the same
+  language.
 
 ## Business page
 
@@ -90,13 +92,13 @@ Top to bottom:
 1. Top bar: "← All businesses" link to the hub (same language) and the EN / TR switch.
 2. Business name, Burak's role, and the company website link if one is supplied.
 3. **Summary** — one paragraph, supplied by Burak.
-4. **Cold email template** — subject line and body, supplied by Burak, shown as plain
+4. **Materials** — see below.
+5. **Cold email template** — subject line and body, supplied by Burak, shown as plain
    text in a monospace block. A **Copy** button copies subject and body together
    (`navigator.clipboard.writeText`; if unavailable, select the block's text so the
    user can copy manually). Button label changes to "Copied" for ~2 seconds. The
    button's labels come from `data-` attributes so the same script serves both
    languages.
-5. **Materials** — see below.
 
 ## Materials
 

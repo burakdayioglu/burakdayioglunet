@@ -19,13 +19,14 @@ p{color:#C3CEDA}
 
 .kicker{margin:clamp(3.5rem,9vw,6rem) 0 1rem;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:#FF8A3D}
 h1{font-weight:600;font-size:clamp(2.5rem,8vw,5rem);line-height:.95;letter-spacing:-.04em;margin:0;overflow-wrap:anywhere}
-.lead{margin:1.5rem 0 0;max-width:52ch}
+.lead{margin:1.5rem 0 0;max-width:52ch;font-size:.9375rem}
+.intro{max-width:none}
 .link{border-bottom:1px solid rgba(255,138,61,.5);padding-bottom:1px}
 
 section{margin-top:clamp(3.5rem,8vw,5.5rem)}
 h2{font-size:.6875rem;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#FF8A3D;margin:0 0 2rem;display:flex;align-items:center;gap:.9rem}
 h2::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(255,138,61,.45),rgba(255,255,255,.06))}
-.prose{max-width:62ch;margin:0}
+.prose{max-width:62ch;margin:0;font-size:.9375rem}
 
 .btn{display:inline-flex;align-items:center;gap:.6rem;min-height:44px;padding:0 1.05rem;border:1px solid rgba(255,255,255,.14);border-radius:2px;color:#C3CEDA;background:rgba(255,255,255,.02);font-size:.6875rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;transition:all .2s ease}
 .btn:hover{border-color:#FF8A3D;color:#FF8A3D;background:rgba(255,138,61,.06)}
@@ -40,4 +41,12 @@ h2::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(
 .row-title{font-weight:500}
 .rows a:hover .row-title{color:#FF8A3D}
 .row-meta{font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:#7C8794}
-.row-desc{flex:1 0 100%;padding-right:max(0px,calc(100% - 62ch));color:#C3CEDA}
+.cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem}
+.cards a{display:flex;flex-direction:column;gap:1.1rem;height:100%;padding:1.75rem;border:1px solid rgba(255,255,255,.1);border-radius:2px;background:rgba(255,255,255,.02);transition:border-color .2s ease,background .2s ease}
+.cards a:hover{border-color:#FF8A3D;background:rgba(255,138,61,.04)}
+.cards a:hover .row-title{color:#FF8A3D}
+.card-logo{display:flex;align-items:center;height:48px}
+.card-logo img{display:block;max-height:100%;max-width:180px;width:auto;height:auto}
+.card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.25rem 1rem}
+.card-desc{font-size:.875rem;line-height:1.6;color:#C3CEDA}
+@media (max-width:760px){.cards{grid-template-columns:1fr}}
