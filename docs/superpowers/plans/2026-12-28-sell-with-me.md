@@ -350,6 +350,8 @@ git commit -m "Add shared styles and script for sell-with-me pages"
 
 All internal links are root-relative (`/sellwithdayioglu/…`) so the same markup works at any depth.
 
+On Turkish pages, anything English that is shown in uppercase (like the domain name) needs `lang="en"`, otherwise Turkish casing turns `i` into `İ`.
+
 - [ ] **Step 2: Run the checker**
 
 Run: `python3 tools/check_sell.py --allow-placeholders`
@@ -475,7 +477,7 @@ git commit -m "Add English sell-with-me business pages with placeholders"
 <div class="grid" aria-hidden="true"></div>
 <main class="wrap">
   <div class="top mono">
-    <span>burakdayioglu.net</span>
+    <span lang="en">burakdayioglu.net</span>
     <span class="top-right"><span><a href="/sellwithdayioglu/" hreflang="en" lang="en">EN</a> / <span class="lang-current" aria-current="true">TR</span></span><a href="#contact">İletişim</a></span>
   </div>
 
